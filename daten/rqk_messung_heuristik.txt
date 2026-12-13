@@ -1,0 +1,7 @@
+rqk_mess_heuristik: 384 Instanzen, Basis 100400, Rechenzeit 5 s
+
+== je Klasse: mittlere Lücke in Prozent (Greedy / lokale Suche / 20 Zufallsstarts) und Zahl der Instanzen mit Wert = Optimum ==
+Z m=128: Lücke 6.94 / 4.34 / 0.72; trifft das Optimum 59 / 96 / 111
+E m=128: Lücke 5.31 / 2.31 / 0.00; trifft das Optimum 48 / 87 / 128
+K m=128: Lücke 6.27 / 3.30 / 0.12; trifft das Optimum 35 / 61 / 120
+GESAMT: 1536 Prüfungen, 0 Fehler

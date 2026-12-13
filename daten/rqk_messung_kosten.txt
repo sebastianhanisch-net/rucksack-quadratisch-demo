@@ -1,0 +1,32 @@
+rqk_mess_kosten: 1408 Instanzen, Basis 100400, Rechenzeit 19 s
+
+== 1. je Klasse (n = 10 und 20 gepoolt): Mittel Lücke A, B, D = A − B in Prozentpunkten ± Standardfehler, Median, A = B, D < 2, Einordnung R1 ==
+Z   m=128: A  13.18 B   8.37 D   4.81 ± 0.72 Median   1.37 A=B  33 D<2  75 B besser  95 schlechter 0 | cvw 0.559 cvr 1.219 -> wie Z
+E   m=128: A  59.71 B  16.08 D  43.63 ± 4.11 Median  25.81 A=B  16 D<2  21 B besser 112 schlechter 0 | cvw 0.000 cvr 0.307 -> wie E
+N   m=128: A  59.10 B  18.01 D  41.09 ± 4.12 Median  26.57 A=B  16 D<2  25 B besser 112 schlechter 0 | cvw 0.078 cvr 0.308 -> wie E
+U3  m=128: A  41.61 B  12.54 D  29.07 ± 2.67 Median  21.38 A=B  18 D<2  26 B besser 110 schlechter 0 | cvw 0.186 cvr 0.379 -> wie E
+U6  m=128: A  23.08 B   9.64 D  13.44 ± 1.47 Median   5.97 A=B  17 D<2  46 B besser 111 schlechter 0 | cvw 0.361 cvr 0.540 -> dazwischen
+K   m=128: A  71.72 B  20.62 D  51.10 ± 3.91 Median  40.50 A=B   3 D<2  10 B besser 125 schlechter 0 | cvw 0.302 cvr 0.149 -> wie E
+G   m=128: A   9.76 B   8.44 D   1.32 ± 0.25 Median   0.04 A=B  58 D<2  99 B besser  70 schlechter 0 | cvw 0.565 cvr 1.705 -> wie Z
+KP  m=128: A  46.24 B  13.60 D  32.64 ± 3.53 Median  16.41 A=B  16 D<2  32 B besser 112 schlechter 0 | cvw 0.302 cvr 0.605 -> wie E
+K0  m=128: A  76.10 B  22.53 D  53.58 ± 4.11 Median  41.66 A=B   3 D<2  10 B besser 125 schlechter 0 | cvw 0.292 cvr 0.036 -> wie E
+K15 m=128: A  51.51 B  15.82 D  35.69 ± 2.84 Median  26.20 A=B   8 D<2  15 B besser 120 schlechter 0 | cvw 0.362 cvr 0.452 -> wie E
+K25 m=128: A  32.80 B  10.86 D  21.94 ± 2.20 Median  14.16 A=B  12 D<2  33 B besser 116 schlechter 0 | cvw 0.466 cvr 0.938 -> wie E
+
+== 2. R2 Dosis E, N, U3, U6, Z: Gewinn sinkt mit der Streuung (gestützt)
+== 3. R3 Spearman über 896 Instanzen: rho(D, cvw) = -0.480, rho(D, cvr) = -0.729
+== 4. R4 Eingriff K gegen KP (m = 128): D(K) 51.10, D(KP) 32.64, Differenz 18.46 ± 1.54 -> die Kostenverteilung allein genügt
+== 5. R6 Rauschdosis K0, K, K15, K25: sinkt mit dem Rauschen
+
+== 6. nachträglich (nicht vorab festgelegt): K − KP nach Dichte ==
+Dichte  25: D(K)  22.33 D(KP)   8.02 Differenz 14.31 ± 3.86 (m=32)
+Dichte  50: D(K)  30.99 D(KP)  11.00 Differenz 19.99 ± 2.52 (m=32)
+Dichte  75: D(K)  59.24 D(KP)  38.12 Differenz 21.12 ± 3.35 (m=32)
+Dichte 100: D(K)  91.84 D(KP)  73.41 Differenz 18.42 ± 2.39 (m=32)
+
+== 7. Mittel von D nach Dichte (E, Z) ==
+E: d=25: 8.0 | d=50: 23.7 | d=75: 61.1 | d=100: 81.7
+Z: d=25: 2.1 | d=50: 3.8 | d=75: 7.2 | d=100: 6.2
+
+B besser/gleich/schlechter als A in 1208/200/0 von 1408 Instanzen (Optimum 0 in 0)
+GESAMT: 4272 Prüfungen, 0 Fehler

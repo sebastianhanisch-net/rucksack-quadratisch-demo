@@ -1,0 +1,7 @@
+Standardform schwach (gleiche Kosten): {'B schließt einen Teil': 20} -> Seed 9000
+Gegenlage: Standardform genügt: {'A und B gleich': 18, 'kein klarer Unterschied': 2} -> Seed 9000
+Kosten wachsen mit dem Nutzen: {'B schließt einen Teil': 20} -> Seed 9000
+Zerlegungsschranke: hilft nicht: {'B besser': 20} -> Seed 9000
+Zerlegungsschranke: hilft: {'Zerlegung besser': 20} -> Seed 9000
+Kein Eigenwert (Greedy-Falle): {'Greedy bleibt bei 0': 20} -> Seed 9000
+GESAMT: 132 Prüfungen, 0 Fehler

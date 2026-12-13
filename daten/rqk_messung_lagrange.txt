@@ -1,0 +1,4 @@
+rqk_mess_lagrange: 108 Instanzen, Basis 100400, Rechenzeit 1 s
+Lagrange-Schranke gleich LP A (relative Abweichung <= 1e-9) in 108 von 108 Instanzen; größte relative Abweichung 8.49e-16
+Schnitt gleich Aufzählung (und mit der gelieferten Menge erreicht) in 324 von 324 Preisen
+GESAMT: 432 Prüfungen, 0 Fehler
